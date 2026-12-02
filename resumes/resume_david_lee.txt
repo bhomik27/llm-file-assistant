@@ -1,0 +1,28 @@
+
+
+
+DAVID    LEE
+
+
+
+   * * * * * * * * * * * * * * * *
+Email:    david.lee@example.com
+
+
+>>> SKILLS <<<
+  • Go     • Kubernetes     • SQL
+  ◦ Terraform   ◦ Linux
+
+
+
+
+EXPERIENCE   ----------------------
+   ► Platform Engineer @ CloudBase (2019 - now)
+         ✔ Managed Kubernetes clusters
+         ✔ Wrote Terraform modules
+
+
+
+EDUCATION: B.Sc. Computing, 2019
+
+

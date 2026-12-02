@@ -1,0 +1,14 @@
+Rahul Mehta
+Email: rahul.mehta@example.com | Phone: +91 96000 33333
+
+SKILLS
+automation, scripting, linux, bash, git
+
+EXPERIENCE
+DevOps Engineer, InfraLabs (2018 - Present)
+- Wrote deployment scripts in python and bash to automate releases
+- Managed linux servers and CI pipelines
+- Used python for log analysis and monitoring alerts
+
+EDUCATION
+B.Sc. Information Systems, 2018
